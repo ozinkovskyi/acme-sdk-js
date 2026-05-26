@@ -88,3 +88,7 @@ const acme = new AcmeClient({
   baseUrl: "https://api.staging.acmeworkflow.example/v1",
 });
 ```
+
+## Retry policy
+
+The SDK does not retry by default. To enable retries, wrap calls in your own retry library (e.g. `p-retry`). Auto-retry on 5xx is on the roadmap for v2.4.
