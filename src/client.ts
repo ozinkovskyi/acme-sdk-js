@@ -43,7 +43,7 @@ export class AcmeClient {
         headers: {
           "content-type": "application/json",
           authorization: `Bearer ${this.apiKey}`,
-          "user-agent": "@acme/sdk/2.3.1",
+          "user-agent": "@acme/sdk/2.3.2",
         },
         body: body ? JSON.stringify(body) : undefined,
         signal: ctrl.signal,
